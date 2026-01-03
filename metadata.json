@@ -1,0 +1,7 @@
+{
+  "name": "CyberDTMF Decoder",
+  "description": "A sci-fi themed audio analyzer that detects Dual-Tone Multi-Frequency (DTMF) telephone keypad sounds from the microphone in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
